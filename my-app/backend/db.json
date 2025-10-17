@@ -1,0 +1,422 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "category": "watches",
+      "title": "Luxury Quartz Watches Men",
+      "mainImage": "https://i.ibb.co/1fzKn1sZ/Luxury2.webp",
+      "basePrice": 60,
+      "discount": {
+        "precentage": 20,
+        "endDate": "2025-09-12T02:05:00"
+      },
+      "colors": [
+        {
+          "id": "1-blue",
+          "color": "blue",
+          "image": "https://i.ibb.co/1fzKn1sZ/Luxury2.webp",
+          "stock": 5
+        },
+        {
+          "id": "1-orange",
+          "color": "orange",
+          "image": "https://i.ibb.co/tT8JkCLD/Luxury3.webp",
+          "stock": 7
+        },
+        {
+          "id": "1-green",
+          "color": "green",
+          "image": "https://i.ibb.co/zhPNVF6d/Luxury4.webp",
+          "stock": 3
+        }
+      ],
+      "models": null,
+      "discription": "To create a profitable online store, First you need to focus on visual appearance of your store. It doesn’t matter if you have the best products catalogue and top notch..."
+    },
+    {
+      "id": 2,
+      "category": "watches",
+      "title": "Minimalist Men Fashion",
+      "mainImage": "https://i.ibb.co/FMCfD6Z/Minimalist-Men-550x.webp",
+      "basePrice": 60,
+      "discount": null,
+      "colors": null,
+      "model": [
+        {
+          "modelId": "E",
+          "stock": 10,
+          "Price": 10
+        },
+        {
+          "modelId": "D",
+          "stock": 15,
+          "Price": 9
+        },
+        {
+          "modelId": "K",
+          "stock": 1,
+          "Price": 7.5
+        },
+        {
+          "modelId": "F",
+          "stock": 3,
+          "Price": 9.56
+        }
+      ],
+      "discription": "Brand Name: UT KAFTLNBand Length: 23cmStyle: simpleMovement: QuartzCertification: CEWater Resistance Depth: No waterproofClasp Type: Bracelet ClaspOrigin: CN(Origin)Case Material: AlloyCase Thickness: 8mmDial Window Material Type: HardlexItem Type: Quartz WristwatchesBoxes & Cases..."
+    },
+    {
+      "id": 3,
+      "category": "watches",
+      "title": "Fashionable casual men",
+      "mainImage": "https://i.ibb.co/r2rpBdX2/Fashionable1-550x.webp",
+      "basePrice": 30,
+      "discount": {
+        "precentage": 5,
+        "endDate": "2025-08-30T23:59:59"
+      },
+      "colors": [
+        {
+          "id": "3-brown",
+          "color": "brown",
+          "image": "https://i.ibb.co/kgc6M326/product-image-1711440354.webp",
+          "stock": 3
+        },
+        {
+          "id": "3-skyblue",
+          "color": "skyblue",
+          "image": "https://i.ibb.co/v4NmzMnz/product-image-1711440356.webp",
+          "stock": 8
+        }
+      ],
+      "models": null,
+      "discription": "To create a profitable online store, First you need to focus on visual appearance of your store. It doesn’t matter if you have the best products catalogue and top notch..."
+    },
+    {
+      "id": 4,
+      "category": "watches",
+      "title": "Fashion Men's Quartz Digital Watch",
+      "mainImage": "https://i.ibb.co/mrTFns9B/Digitalwatch1-550x.webp",
+      "basePrice": 45,
+      "discount": null,
+      "colors": [
+        {
+          "id": "4-red",
+          "color": "red",
+          "image": "https://i.ibb.co/mrTFns9B/Digitalwatch1-550x.webp",
+          "stock": 3
+        },
+        {
+          "id": "4-blue",
+          "color": "blue",
+          "image": "https://i.ibb.co/FLDxRRBK/Quartz2.webp",
+          "stock": 8
+        },
+        {
+          "id": "4-black",
+          "color": "black",
+          "image": "https://i.ibb.co/23Gz6xnC/Quartz3.webp",
+          "stock": 8
+        },
+        {
+          "id": "4-orange",
+          "color": "orange",
+          "image": "https://i.ibb.co/8n41KCQd/Quartz5.webp",
+          "stock": 8
+        }
+      ],
+      "models": null,
+      "discription": "To create a profitable online store, First you need to focus on visual appearance of your store. It doesn’t matter if you have the best products catalogue and top notch..."
+    },
+    {
+      "id": 5,
+      "category": "watches",
+      "title": "Stainless Steel VIP Watch",
+      "mainImage": "https://i.ibb.co/z1xRNqx/Stainless1-550x.webp",
+      "basePrice": 85,
+      "discount": {
+        "precentage": 35,
+        "endDate": "2025-10-30T23:59:59"
+      },
+      "colors": [
+        {
+          "id": "5-gray",
+          "color": "gray",
+          "image": "https://i.ibb.co/z1xRNqx/Stainless1-550x.webp",
+          "stock": 3
+        },
+        {
+          "id": "5-yellow",
+          "color": "yellow",
+          "image": "https://i.ibb.co/Kj7yWht0/VIP2.webp",
+          "stock": 10
+        },
+        {
+          "id": "5-orange",
+          "color": "orange",
+          "image": "https://i.ibb.co/4njFsgyJ/VIP3.webp",
+          "stock": 2
+        },
+        {
+          "id": "5-green",
+          "color": "green",
+          "image": "https://i.ibb.co/6cVNy85c/VIP4.webp",
+          "stock": 18
+        },
+        {
+          "id": "5-brown",
+          "color": "brown",
+          "image": "https://i.ibb.co/jvXN6QPv/VIP5.webp",
+          "stock": 8
+        }
+      ],
+      "models": null,
+      "discription": "To create a profitable online store, First you need to focus on visual appearance of your store. It doesn’t matter if you have the best products catalogue and top notch..."
+    },
+    {
+      "id": 6,
+      "category": "watches",
+      "title": "SYNOKE Watch Man Digital",
+      "mainImage": "https://i.ibb.co/yL00Mzs/SYNOKE1-550x.webp",
+      "basePrice": 12,
+      "discount": null,
+      "colors": null,
+      "model": null,
+      "stock": 5,
+      "images": [
+        "https://i.ibb.co/yL00Mzs/SYNOKE1-550x.webp",
+        "https://i.ibb.co/tpgLcR9t/product-image-1540222690.webp",
+        "https://i.ibb.co/0jxJgPP9/product-image-1540222688.webp",
+        "https://i.ibb.co/5XkGNMSt/product-image-1540222686.webp"
+      ],
+      "discription": "Brand Name: UT KAFTLNBand Length: 23cmStyle: simpleMovement: QuartzCertification: CEWater Resistance Depth: No waterproofClasp Type: Bracelet ClaspOrigin: CN(Origin)Case Material: AlloyCase Thickness: 8mmDial Window Material Type: HardlexItem Type: Quartz WristwatchesBoxes & Cases..."
+    },
+    {
+      "id": 7,
+      "category": "watches",
+      "title": "Quartz Wristwatch Luminous",
+      "mainImage": "https://i.ibb.co/TqBPqqBg/Luminous1-550x.webp",
+      "basePrice": 5.32,
+      "discount": {
+        "precentage": 8,
+        "endDate": "2025-09-30T23:59:59"
+      },
+      "colors": null,
+      "model": [
+        {
+          "modelId": "01 Black-Black",
+          "image": "https://i.ibb.co/TqBPqqBg/Luminous1-550x.webp",
+          "stock": 2,
+          "Price": 5.32
+        },
+        {
+          "modelId": "09 Leather-Gold-Brow",
+          "image": "https://i.ibb.co/wZ421JSZ/Luminous4.webp",
+          "stock": 3,
+          "Price": 7.32
+        },
+        {
+          "modelId": "11 Leather-Gold-Blue",
+          "image": "https://i.ibb.co/CCTs795/Luminous5.webp",
+          "stock": 5,
+          "Price": 10
+        },
+        {
+          "modelId": "12 Leather-Black-Blue",
+          "image": "https://i.ibb.co/CCTs795/Luminous5.webp",
+          "stock": 5,
+          "Price": 18.75
+        }
+      ],
+      "images": null,
+      "discription": "Brand Name: UT KAFTLNBand Length: 23cmStyle: simpleMovement: QuartzCertification: CEWater Resistance Depth: No waterproofClasp Type: Bracelet ClaspOrigin: CN(Origin)Case Material: AlloyCase Thickness: 8mmDial Window Material Type: HardlexItem Type: Quartz WristwatchesBoxes & Cases..."
+    },
+    {
+      "id": 8,
+      "category": "watches",
+      "title": "Self Wind Mechanical Net",
+      "mainImage": "https://i.ibb.co/TqBPqqBg/Luminous1-550x.webp",
+      "basePrice": 60.78,
+      "discount": {
+        "precentage": 12,
+        "endDate": "2025-11-30T23:59:59"
+      },
+      "colors": null,
+      "model": null,
+      "stock": 13,
+      "images": [
+        "https://i.ibb.co/1fmx4LdQ/Selfwind.webp",
+        "https://i.ibb.co/TZgQH0t/Selfwind-0a672b86-9d1d-4bad-b906-20999c01f8c0.webp"
+      ],
+      "discription": "Brand Name: UT KAFTLNBand Length: 23cmStyle: simpleMovement: QuartzCertification: CEWater Resistance Depth: No waterproofClasp Type: Bracelet ClaspOrigin: CN(Origin)Case Material: AlloyCase Thickness: 8mmDial Window Material Type: HardlexItem Type: Quartz WristwatchesBoxes & Cases..."
+    }
+  ],
+  "Wishlist": [
+    {
+      "userId": "JrSlWEPF1hNMYqgsMc1vLLHIq6D3",
+      "productId": 3,
+      "id": 2
+    },
+    {
+      "userId": "JrSlWEPF1hNMYqgsMc1vLLHIq6D3",
+      "productId": 3,
+      "id": 3
+    },
+    {
+      "userId": "JrSlWEPF1hNMYqgsMc1vLLHIq6D3",
+      "productId": 2,
+      "id": 5
+    },
+    {
+      "userId": "JrSlWEPF1hNMYqgsMc1vLLHIq6D3",
+      "productId": 8,
+      "id": 6
+    },
+    {
+      "userId": "3nxooahW61Qp7EoppCjqLaEp8IR2",
+      "productId": 2,
+      "id": 7
+    },
+    {
+      "userId": "DJUom6fEnheHwnN9z0RFxsxdHk43",
+      "productId": 6,
+      "id": 8
+    },
+    {
+      "userId": "DJUom6fEnheHwnN9z0RFxsxdHk43",
+      "productId": 2,
+      "id": 9
+    },
+    {
+      "userId": "DJUom6fEnheHwnN9z0RFxsxdHk43",
+      "productId": 4,
+      "id": 10
+    },
+    {
+      "userId": "DJUom6fEnheHwnN9z0RFxsxdHk43",
+      "productId": 3,
+      "id": 11
+    },
+    {
+      "userId": "EAFss5PlpcSbqGbwQq0YrdrCJFg1",
+      "productId": 1,
+      "id": 15
+    },
+    {
+      "userId": "A1K0JaDdyOZrRepVEyJC8cnM3W23",
+      "productId": 2,
+      "id": 17
+    },
+    {
+      "userId": "A1K0JaDdyOZrRepVEyJC8cnM3W23",
+      "productId": 6,
+      "id": 19
+    },
+    {
+      "userId": "EAFss5PlpcSbqGbwQq0YrdrCJFg1",
+      "productId": 4,
+      "id": 21
+    },
+    {
+      "userId": "EAFss5PlpcSbqGbwQq0YrdrCJFg1",
+      "productId": 3,
+      "id": 22
+    },
+    {
+      "userId": "DnUotKsIkzWQ7lujGuJXkEHYqg63",
+      "productId": 6,
+      "id": 26
+    },
+    {
+      "id": 30
+    },
+    {
+      "id": 31
+    },
+    {
+      "userId": "DnUotKsIkzWQ7lujGuJXkEHYqg63",
+      "productId": 3,
+      "id": 33
+    },
+    {
+      "userId": "DnUotKsIkzWQ7lujGuJXkEHYqg63",
+      "productId": 4,
+      "id": 34
+    },
+    {
+      "userId": "XgGNfZdM9ERYRDSOfEtBtU6M2G02",
+      "productId": 4,
+      "id": 35
+    },
+    {
+      "userId": "XgGNfZdM9ERYRDSOfEtBtU6M2G02",
+      "productId": 3,
+      "id": 36
+    },
+    {
+      "userId": "XgGNfZdM9ERYRDSOfEtBtU6M2G02",
+      "productId": 1,
+      "id": 38
+    },
+    {
+      "userId": "XgGNfZdM9ERYRDSOfEtBtU6M2G02",
+      "productId": 7,
+      "id": 39
+    },
+    {
+      "userId": "fjUHe7Fgkzab0iBpy51Jt5rwRlj2",
+      "productId": 3,
+      "id": 41
+    },
+    {
+      "userId": "fjUHe7Fgkzab0iBpy51Jt5rwRlj2",
+      "productId": 8,
+      "id": 42
+    },
+    {
+      "userId": "fjUHe7Fgkzab0iBpy51Jt5rwRlj2",
+      "productId": 5,
+      "id": 43
+    },
+    {
+      "userId": "XgGNfZdM9ERYRDSOfEtBtU6M2G02",
+      "productId": 6,
+      "id": 44
+    },
+    {
+      "userId": "XgGNfZdM9ERYRDSOfEtBtU6M2G02",
+      "productId": 2,
+      "id": 45
+    },
+    {
+      "userId": "Ny8hCCa1H2gulo6Uavp58RfQBDs2",
+      "productId": 2,
+      "id": 46
+    },
+    {
+      "userId": "64I6PCsmQ0eJ2aGRXZhYgR6zLyD2",
+      "productId": 2,
+      "id": 47
+    },
+    {
+      "userId": "NgJSjJ6jRNh0opMOvHKc4Na7haw1",
+      "productId": 3,
+      "id": 50
+    },
+    {
+      "userId": "NgJSjJ6jRNh0opMOvHKc4Na7haw1",
+      "productId": 2,
+      "id": 51
+    },
+    {
+      "userId": "NgJSjJ6jRNh0opMOvHKc4Na7haw1",
+      "productId": 5,
+      "id": 52
+    },
+    {
+      "userId": "NgJSjJ6jRNh0opMOvHKc4Na7haw1",
+      "productId": 6,
+      "id": 53
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+body{
+    transition: 0.5s;
+}
+
+.icon{
+    top: 0 ;
+    left: 0;
+    /* transform: translate(-50% , -50%); */
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items:flex-end;
+    gap: 10px;
+    transition:  0.5s ease;
+    opacity: 0;
+    z-index: 10;
+    pointer-events: none;
+    padding: 20px;
+    background: linear-gradient(to top, rgba(0,0,0,0.3), transparent);
+}
+
+
+.im:hover .icon{
+    opacity: 1;
+    pointer-events: auto;
+    background: linear-gradient(to top, rgba(0,0,0,0.5), transparent);
+}
+
+.icon button{
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+    border: 2px solid rgba(255,255,255,0.2);
+}
+
+.icon button:hover{
+    transform: scale(1.1);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+    border: 2px solid rgba(255,255,255,0.5);
+}
+
+@media(max-width:600px){
+    .icon{
+        flex-direction: column;
+        justify-content: flex-end;
+        align-items: center;
+        gap: 8px;
+
+    }
+    .icon button{
+        padding: 8px;
+        font-size: 14px;
+    }
+    
+}
+
+.product{
+    position: relative;
+}
+.product .discount{
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    width: 45px;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: radial-gradient(red, gold );
+    border-radius: 50%;
+    cursor: pointer;
+    color: #fff;
+}
+.var{
+    display: flex;
+    gap: 15px;
+    height: 13px;
+    justify-content: center;
+}
+.bg{
+    cursor: pointer;
+}
+.var button{
+    position: relative;
+    transition: 0.3s;
+    width: 13px;
+    height: 13px;
+    border-radius: 50%;
+    opacity: 0.5;
+    outline: 2px solid #ddd;
+    outline-offset: 3px;
+    background-color: orange;
+    cursor: pointer;
+}
+.var button::after{
+    content: '';
+    border-top: 7px solid #000;
+    border-bottom: 7px solid transparent;
+    border-right: 7px solid transparent;
+    border-left: 7px solid transparent;
+    left: 50%;
+    transition: 0.3s;
+    transform: translateX(-50%);
+    bottom: -10px;
+}
+.var button:hover{
+    opacity: 1;
+}
+.var button:hover span{
+    top: -30px;
+    opacity: 1;
+    visibility: visible;
+}
+.var button span{
+
+    position: absolute;
+    width: max-content;
+    height: max-content;
+    background: #000;
+    color: #fff;
+    top: -50px;
+    transition: 0.5s;
+    padding: 1px ,5px;
+    opacity: 0;
+    visibility: hidden;
+    
+}
+.counterDown{
+     top: 0 ;
+     left: 0;
+     /* transform: translate(-50% , -50%); */
+     width: 100%;
+     height: 100%;
+     display: flex;
+     justify-content: center;
+     align-items:flex-end;
+     gap: 10px;
+     transition:  0.5s ease;
+    }
+    
+    .im:hover .counterDown{
+        opacity: 0;
+    }

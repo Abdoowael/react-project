@@ -1,0 +1,34 @@
+body{
+    transition: 0.5s;
+}
+
+.icon{
+    top: 0 ;
+    left: 0;
+    /* transform: translate(-50% , -50%); */
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items:flex-end;
+    gap: 10px;
+    transition:  0.5s ease;
+}
+
+.im:hover .icon{
+    opacity: 1;
+}
+@media(max-width:600px){
+    .icon{
+        flex-direction: column;
+        justify-content: flex-end;
+        align-items: center;
+        gap: 8px;
+
+    }
+    .icon button{
+        padding: 8px;
+        font-size: 14px;
+    }
+    
+}

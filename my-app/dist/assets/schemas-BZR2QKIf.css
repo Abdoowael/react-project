@@ -1,0 +1,1 @@
+.btn:disabled{opacity:.5;cursor:not-allowed}.btn:hover:not(:disabled){background-color:#fff;color:#000}input::-ms-reveal,input::-ms-clear,input::-webkit-clear-button,input::-webkit-reveal{display:none}
